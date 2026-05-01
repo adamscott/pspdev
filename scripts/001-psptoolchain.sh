@@ -2,9 +2,9 @@
 # psptoolchain.sh by fjtrujy
 
 ## Download the source code.
-REPO_URL="https://github.com/pspdev/psptoolchain"
+REPO_URL="https://github.com/adamscott/psptoolchain"
 REPO_FOLDER="psptoolchain"
-BRANCH_NAME="master"
+BRANCH_NAME="fix-macport"
 if test ! -d "$REPO_FOLDER"; then
 	git clone --depth 1 -b $BRANCH_NAME $REPO_URL && cd $REPO_FOLDER || { exit 1; }
 else
